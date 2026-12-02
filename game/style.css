@@ -1,0 +1,47 @@
+/* NOVA NET — page chrome around the canvas. The game itself draws
+   everything inside the canvas, so this file only centers it. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #04060f;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+}
+
+canvas {
+  display: block;
+  width: min(1160px, 96vw);
+  height: auto;
+  border: 2px solid #1d2f52;
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(55, 224, 160, 0.12), 0 0 120px rgba(88, 60, 220, 0.25);
+  background: #070b1e;
+  cursor: crosshair;
+}
+
+.hint {
+  margin: 0;
+  color: #8fa8c8;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
